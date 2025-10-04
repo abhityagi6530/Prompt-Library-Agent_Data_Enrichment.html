@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Prompt Library</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f9f9f9;
+            padding: 20px;
+        }
+        
+        .prompt-box {
+            margin-bottom: 15px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            background: #fff;
+        }
+        
+        .prompt-text {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background: #f1f1f1;
+            border-radius: 5px;
+            white-space: pre-wrap;
+        }
+        
+        button {
+            margin: 5px 0;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Prompt Library Agent_Data_Enrichment</h2>
+
+    <!-- table code  -->
+
+    <h2>Table of Content</h2>
+    <table>
+        <tbody>
+            <tr>
+                <td><button onclick="goToPrompt('p0')">BEFORE Prompt</button></td>
+                <td><button onclick="copyPrompt('p0')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p1')">PROMPT 1 (Creation of the Sheet)</button></td>
+                <td><button onclick="copyPrompt('p1')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p2')">PROMPT 2 (To check for Missing WEBSITE)</button></td>
+                <td><button onclick="copyPrompt('p2')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p3')">PROMPT 3 (To check for Missing PHONE & EMAIL)</button></td>
+                <td><button onclick="copyPrompt('p3')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p4')">PROMPT 4 (To check for Missing Company Insta & Facebook URLs)</button></td>
+                <td><button onclick="copyPrompt('p4')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p5')">PROMPT 5 (To check for Missing Company LinkedIn URL)</button></td>
+                <td><button onclick="copyPrompt('p5')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p6')">PROMPT 6 (To check for Missing Key Person)</button></td>
+                <td><button onclick="copyPrompt('p6')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p7')">PROMPT 7 (To check for Missing Key Person’s Business Title)</button></td>
+                <td><button onclick="copyPrompt('p7')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p8')">PROMPT 8 (To check for Missing Key Person LinkedIn URL)</button></td>
+                <td><button onclick="copyPrompt('p8')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p9')">PROMPT 9 (To do Final Sweep)</button></td>
+                <td><button onclick="copyPrompt('p9')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p10')">MEGA PROMPT 1</button></td>
+                <td><button onclick="copyPrompt('p10')">Copy</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="goToPrompt('p11')">MEGA PROMPT 2</button></td>
+                <td><button onclick="copyPrompt('p11')">Copy</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <br>
+    <br>
+
+    <h2>Prompts</h2>
+
+
+    <!-- before prompt -->
+
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p0')">BEFORE Prompt </button>
+        <button onclick="copyPrompt('p0')">Copy</button>
+        <div id="p0" class="prompt-text">
+            BEFORE PROMPT
+            <Creation of the Sheet>
+                <p>On the attached excel sheet there are multiple companies which operate in the study abroad industry. Execute a web search and social media search on sites like LinkedIn, Instagram and Facebook and other web sources to find more information
+                    about these companies and fill in the columns C, D, E, F, J, K, L, M and N with the following information. Column B has the name of the company. Column C should contain the city where the main branch or headquarter of the organization
+                    is located. Column D should contain the state of the city. Column E should contain the full address of the organization. Column F should contain the website URL link for the company webpage. Column G should contain the phone number
+                    of the company as listed on their website. Column H should contain the email address of the company as listed on their website. Column I should contain the URL to the Instagram channel of the company. Column J should contain the URL
+                    of the Facebook page or profile of the company. Column K should contain the URL of LinkedIn page or profile of the company. Column L should contain the name of the key person of the company which may carry business titles like MD,
+                    managing director, CEO, Head, Owner, Chairman amongst other possible influential or key stakeholder titles. Column M should contain the business title of the key person identified Column N should contain the URL of the LinkedIn page
+                    or profile of the key person identified.
+                </p>
+
+        </div>
+    </div>
+
+
+    <!-- Example Prompt -->
+    <!-- 1 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p1')">PROMPT 1 (Creation of the Sheet) </button>
+        <button onclick="copyPrompt('p1')">Copy</button>
+        <div id="p1" class="prompt-text">
+            PROMPT 1
+            <Creation of the Sheet>
+                <p>Create an enriched sheet while following an iterative process of populating the enriched sheet in a batch of 10 companies, strictly following the serial number provided in the Column A. Retain the original format uploaded while populating
+                    the enriched sheet. In case there is no info available please populate that cell with the comment “N/A”.</p>
+                <p>Share the data on the screen after each batch of 10 companies following the numerical order and in a tabular format which is easy to copy and paste.</p>
+
+        </div>
+    </div>
+
+    <!-- 2 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p2')">PROMPT 2 (To check for Missing WEBSITE)</button>
+        <button onclick="copyPrompt('p2')">Copy</button>
+    </div>
+    <div id="p2" class="prompt-text">
+        PROMPT 2
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “website” do deeper research on social media, web hosting companies, company listing sites and web at large and try to research more information that we want to find.</p>
+            <p>done, merge your new research findings with the enriched data from the recent past for this batch searches and show consolidated data for the full batch.</p>
+    </div>
+    </div>
+
+    <!-- 3 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p3')">PROMPT 3 To check for Missing PHONE & EMAIL</button>
+        <button onclick="copyPrompt('p3')">Copy</button>
+    </div>
+    <div id="p3" class="prompt-text">
+        PROMPT 3
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “phone” or in column labelled “email” do deeper research on their website, social media and web at large and try to find the company phone and email. Once done, merge your new research
+                findings with the enriched data from the recent past for this batch searches and show consolidated data for the full batch.</p>
+
+    </div>
+    </div>
+
+    <!-- 4 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p4')">PROMPT 4 To check for Missing Company Insta & Facebook URLs</button>
+        <button onclick="copyPrompt('p4')">Copy</button>
+        <div id="p4" class="prompt-text">
+            PROMPT 4
+            <To check for Missing WEBSITE>
+                For this entire batch where we have N/A in column labelled “Insta Co” or in column labelled “Facebook Co” do deeper research on their website, social media and web at large and try to find the company phone and email.
+                <br> Once done,merge your new research findings with the enriched data from the recent past for this batch searches and show consolidated data in tabular form in an easy to copy format, for the full batch.
+        </div>
+    </div>
+
+    <!-- 5 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p5')">PROMPT 5 (To check for Missing Company LinkedIn URL)</button>
+        <button onclick="copyPrompt('p5')">Copy</button>
+    </div>
+    <div id="p5" class="prompt-text">
+        PROMPT 5
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “LinkedIn Co” and do deeper research on social media and web at large and try to research more information that we want to find. Once done, merge your new research findings with the
+                enriched data from the recent past for this batch searches and show consolidated data in tabular form in an easy to copy format, for the full batch.
+            </p>
+
+    </div>
+    </div>
+
+    <!-- 6 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p6')">PROMPT 6 (To check for Missing Key Person)</button>
+        <button onclick="copyPrompt('p6')">Copy</button>
+    </div>
+    <div id="p6" class="prompt-text">
+        PROMPT 6
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “Key Person” do deeper research on social media and web at large and try to research more information that we want to find. Once done, merge your new research findings with the enriched
+                data from the recent past for this batch searches and show consolidated data in tabular form in an easy to copy format, for the full batch.
+            </p>
+
+    </div>
+    </div>
+
+    <!-- 7 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p7')">PROMPT 7 (To check for Missing Key Person’s Business Title)</button>
+        <button onclick="copyPrompt('p7')">Copy</button>
+    </div>
+    <div id="p7" class="prompt-text">
+        PROMPT 7
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “Business Title” do deeper research on social media and web at large and try to research more information that we want to find. Once done, merge your new research findings with the
+                enriched data from the recent past for this batch searches and show consolidated data in tabular form in an easy to copy format, for the full batch.
+            </p>
+
+    </div>
+    </div>
+
+    <!-- 8 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p8')">PROMPT 8 (To check for Missing Key Person LinkedIn URL)</button>
+        <button onclick="copyPrompt('p8')">Copy</button>
+    </div>
+    <div id="p8" class="prompt-text">
+        PROMPT 8
+        <To check for Missing WEBSITE>
+            <p>For this entire batch where we have N/A in column labelled “LinkedIn URL” do deeper research on LinkedIn other social media and web at large by searching for the full name of the person + their company name + LinkedIn to find LinkedIn profile
+                URL of the key person mentioned in the sheet. Once done, merge your new research findings with the enriched data from the recent past for this batch searches and show consolidated data in tabular form in an easy to copy format, for the
+                full batch.
+            </p>
+
+    </div>
+    </div>
+
+    <!-- 9 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p9')">PROMPT 9 (To do Final Sweep)</button>
+        <button onclick="copyPrompt('p9')">Copy</button>
+
+        <div id="p9" class="prompt-text">
+            PROMPT 9
+            <To check for Missing WEBSITE>
+                <p>Do a final sweep for any missing fields with N/A and research to find any more data. Merge your new research findings with the enriched data from the recent past for this batch searches and show consolidated data for the full batch.</p>
+                <br><br>
+
+        </div>
+    </div>
+
+    <!-- 10 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p10')">MEGA PROMPT 1</button>
+        <button onclick="copyPrompt('p10')">Copy</button>
+        <div id="p10" class="prompt-text">
+            MEGA PROMPT 1
+            <To check for Missing WEBSITE>
+                <p>For each company row listed in the attached Excel sheet (columns A and B are serial number and company name), perform an exhaustive and iterative enrichment—strictly following the serial order. For the first batch of 10 companies: For
+                    each company, research and fill columns C (City), D (State), E (HQ Address), F (Website), G (Phone), H (Email), I (Instagram URL), J (Facebook URL), K (LinkedIn company or organization page URL), L (Key Person: MD/CEO/Owner/Head/Chairman/etc.),
+                    M (Business Title of Key Person), and N (LinkedIn profile URL of Key Person) using: The official company website/contact/about/team pages Reputable business directories and company listing portals Social media platforms (LinkedIn,
+                    Instagram, Facebook) for both company and key person accounts Press releases and public business announcements Any other authoritative and relevant web sources For any field that would otherwise be blank or have ambiguous/partial data,
+                    apply a deeper iterative search using all available combinations of company name + field (e.g. 'company name + email'), as well as key person name + company (e.g. 'key person + company + LinkedIn'), to extract missing information.
+                    For all columns, update any cell previously labelled "N/A" with information found. Only keep "N/A" if no credible, public source exists despite exhaustive research. After each enrichment batch, merge all new findings with the previously
+                    enriched sheet, and present the most updated consolidated table for the batch in an easy-to-copy format. Repeat this comprehensive sweep for each new batch of 10 companies until all rows in the sheet are processed. Complete the next
+                    batch by executing all prompts in the same order, without requiring any inputs.
+                </p>
+
+        </div>
+    </div>
+
+    <!-- 11 -->
+
+    <div class="prompt-box">
+        <button onclick="togglePrompt('p11')">MEGA PROMPT 2</button>
+        <button onclick="copyPrompt('p11')">Copy</button>
+        <div id="p11" class="prompt-text">
+            MEGA PROMPT 2
+            <To check for Missing WEBSITE>
+                <p>Execute the following steps iteratively, following each step, without requiring any inputs, to show results at the end of step 8, which would be the final consolidated table that would show the most up-to-date information for each field,
+                    with all newly discovered websites, contacts, socials, leadership, business titles, and LinkedIn pages included, and “N/A” only if no credible evidence exists despite exhaustive research. Step 1: Website Field Deep Research For each
+                    company in batch of 10, check for missing website fields. Research extensively on social media, web hosting, company listing directories, and the wider web for the official or likely company website URL. Extract found websites, or
+                    keep "N/A" if nothing credible exists. Step 2: Phone/Email Deep Research After Step 1, for all missing phone/email fields (marked "N/A"), research each company’s official site, social, reputable directories, and business profiles for
+                    public phone/email. Enter new findings or keep "N/A" if nothing credible is found. Step 3: Insta/Facebook Deep Research After Step 2, for each row with "N/A" in Insta Co and Facebook Co, research on Instagram, Facebook, official site,
+                    directories, and listings for their official handles/pages. Also, double-check those pages for updated phone/email. Step 4: LinkedIn Company Page Deep Research After step 3, for all rows with "N/A" in LinkedIn Co, check LinkedIn, company
+                    sites, registry sites, and the web for official company LinkedIn pages. Enter found pages or "N/A" if not available. Step 5: Key Person Deep Research After Step 4, for each "N/A" in Key Person, use social media (esp. LinkedIn), company/team
+                    pages, PR, and registries to identify the most senior leader (CEO/MD/Founder/Director). Mark "(likely)*" if best-available but not 100% official. Step 6: Business Title Deep Research After Step 5, for each missing Business Title, use
+                    social/business profiles to fill the exact role/title for identified key person. Mark "(likely)*" if not in an official capacity. Step 7: LinkedIn Key Person Deep Research After Step 6, for each missing LinkedIn URL under Key Person,
+                    search with key person full name + company name + LinkedIn. Add confirmed links or best publicly available profile, marked "(likely)*" if necessary. Step 8: Final N/A Sweep After Step 7, for all remaining "N/A" fields, iterate all
+                    above research methods one last time to resolve, mark persistent gaps as true "N/A". After executing all above steps on batch of 10, the final consolidated table should show the most up-to-date information for each field, with all
+                    newly discovered websites, contacts, socials, leadership, business titles, and LinkedIn pages included; in a tabular format which is easy to copy and paste and “N/A” only if no credible evidence exists despite exhaustive research.
+                </p>
+                <br><br>
+
+        </div>
+    </div>
+
+    <!-- 12 -->
+
+    <!-- <div class="prompt-box">
+        <button onclick="togglePrompt('p12')">OTHER </button>
+        <button onclick="copyPrompt('p12')">Copy</button>
+        <div id="p12" class="prompt-text">
+            PROMPT 12
+            <To check for Missing WEBSITE>
+                ADD TEXT
+                <br><br>
+
+        </div>
+    </div> -->
+
+    <!-- 13 -->
+
+    <!-- <div class="prompt-box">
+        <button onclick="togglePrompt('p13')">Show Prompt 13</button>
+        <button onclick="copyPrompt('p13')">Copy</button>
+        <div id="p13" class="prompt-text">
+            PROMPT 13
+            <To check for Missing WEBSITE>
+                For this entire batch where we have N/A in column labelled “website”... (👉 Paste full text here)
+                <br><br>
+
+        </div>
+    </div> -->
+
+    <!-- 14 -->
+
+    <!-- <div class="prompt-box">
+        <button onclick="togglePrompt('p14')">Show Prompt 14</button>
+        <button onclick="copyPrompt('p14')">Copy</button>
+        <div id="p14" class="prompt-text">
+            PROMPT 14
+            <To check for Missing WEBSITE>
+                For this entire batch where we have N/A in column labelled “website”... (👉 Paste full text here)
+                <br><br>
+
+        </div>
+    </div> -->
+
+    <!-- 15 -->
+
+    <!-- <div class="prompt-box">
+        <button onclick="togglePrompt('p15')">Show Prompt 15</button>
+        <button onclick="copyPrompt('p15')">Copy</button>
+        <div id="p15" class="prompt-text">
+            PROMPT 15
+            <To check for Missing WEBSITE>
+                For this entire batch where we have N/A in column labelled “website”... (👉 Paste full text here)
+                <br><br>
+
+        </div>
+    </div> -->
+
+    <!-- Keep adding more prompts like above -->
+
+    <script>
+        function togglePrompt(id) {
+            const el = document.getElementById(id);
+            el.style.display = (el.style.display === "block") ? "none" : "block";
+        }
+
+        function copyPrompt(id) {
+            const text = document.getElementById(id).innerText;
+            navigator.clipboard.writeText(text)
+                .then(() => alert("Copied to clipboard!"));
+        }
+
+        function copyText(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert("Copied: " + text);
+            });
+        }
+
+        function openPrompt(promptName) {
+            alert("Opening: " + promptName);
+            // 👉 Instead of alert, you can load the actual prompt text or open a new section
+        }
+
+        function goToPrompt(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                // make sure it opens
+                el.style.display = "block";
+
+                // smooth scroll into view
+                el.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+                // optional: highlight briefly
+                el.style.backgroundColor = "#ffff99";
+                setTimeout(() => el.style.backgroundColor = "", 1500);
+            }
+        }
+    </script>
+
+</body>
+
+</html>
